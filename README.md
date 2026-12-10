@@ -17,3 +17,8 @@
 ## 수동 실행
 
 Actions 탭에서 "Publish Instagram Carousel" 워크플로우를 `workflow_dispatch`로 수동 실행할 수도 있음.
+
+## 문서
+
+- [docs/token-guide.md](docs/token-guide.md) — Instagram 토큰·계정 ID·GH_PAT 발급 방법
+- [docs/auto-operation.md](docs/auto-operation.md) — 13개 기획 스킬 + ig-mcp 자동 운영 구성안
