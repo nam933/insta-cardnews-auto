@@ -1,0 +1,56 @@
+{
+  "token_set": true,
+  "user_set": true,
+  "token_check": {
+    "http": 200,
+    "error": null
+  },
+  "lh3": {
+    "create": {
+      "http": 200,
+      "body": {
+        "id": "18157067833552936"
+      }
+    },
+    "status": {
+      "http": 200,
+      "body": {
+        "status_code": "FINISHED",
+        "status": "FINISHED",
+        "id": "18157067833552936"
+      }
+    }
+  },
+  "usercontent": {
+    "create": {
+      "http": 200,
+      "body": {
+        "id": "18157067854552936"
+      }
+    },
+    "status": {
+      "http": 200,
+      "body": {
+        "status_code": "FINISHED",
+        "status": "FINISHED",
+        "id": "18157067854552936"
+      }
+    }
+  },
+  "uc": {
+    "create": {
+      "http": 200,
+      "body": {
+        "id": "18157067872552936"
+      }
+    },
+    "status": {
+      "http": 200,
+      "body": {
+        "status_code": "FINISHED",
+        "status": "FINISHED",
+        "id": "18157067872552936"
+      }
+    }
+  }
+}
